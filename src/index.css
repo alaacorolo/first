@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #FFFFFF;
+    --foreground: #0B0B0B;
+    --card: #F9F9F9;
+    --card-foreground: #0B0B0B;
+    --border: #E5E5E5;
+  }
+
+  .dark {
+    --background: #0D1B19; /* Darker teal for background */
+    --foreground: #EEEEEE;
+    --card: #1F6F5F;
+    --card-foreground: #EEEEEE;
+    --border: rgba(111, 207, 151, 0.1);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-[var(--background)] text-[var(--foreground)] font-sans transition-colors duration-300;
+  }
+  
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--background);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2FA084;
+    border-radius: 4px;
+  }
+}
+
+.gold-glow:hover {
+  box-shadow: 0 0 20px rgba(111, 207, 151, 0.4);
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #2FA084;
+  border-radius: 10px;
+}
+
+.content-visibility-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 1000px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

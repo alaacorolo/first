@@ -1,0 +1,17 @@
+
+import React from 'react';
+
+interface SchemaProps {
+  data: object;
+}
+
+const Schema: React.FC<SchemaProps> = ({ data }) => {
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+    />
+  );
+};
+
+export default Schema;

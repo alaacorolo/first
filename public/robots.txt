@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abonnementsmarterpro.fr/sitemap.xml
